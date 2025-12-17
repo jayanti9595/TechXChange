@@ -1,0 +1,17 @@
+.scrollable-tbody {
+  display: block;
+  max-height: 480px; /* 8 rows * ~60px each = 480px */
+  overflow-y: auto;
+}
+
+.scrollable-tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.scrollable-tbody td, 
+.scrollable-tbody th {
+  text-align: center;
+  vertical-align: middle;
+}

@@ -1,0 +1,169 @@
+// @import './variables.scss';
+
+// .mc-card{
+//     background-color: $bg-white;
+//     border-radius: 8px;
+//     margin-bottom: 24px;
+//     padding: 20px;
+//     transition: all .3s linear;
+//     -webkit-transition: all .3s linear;
+//     &:hover{
+//         box-shadow: 0 15px 25px 0 rgba( 0, 0, 0, 6%);
+//     }
+//     .mc-breadcrumb {
+//         align-items: center;
+//         display: flex;
+//         gap: 0;
+//         justify-content: space-between;
+//         .mc-breadcrumb-title {
+//             font-size: 20px;
+//             text-transform: capitalize;
+//             margin-bottom: 0px;
+//         }
+
+//         .mc-breadcrumb-list {
+//             align-items: center;
+//             display: flex;
+//             gap: 0;
+//             justify-content: flex-start;
+//             flex-wrap: wrap;
+//               margin-bottom: 0px;
+//             .mc-breadcrumb-item {
+//                 align-items: center;
+//                 color: $bg-white;
+//                 display: flex;
+//                 font-size: 14px;
+//                 text-transform: capitalize;
+//                 transition: all .3s linear;
+//                 -webkit-transition: all .3s linear;
+//                 -moz-transition: all .3s linear;
+//                 -ms-transition: all .3s linear;
+//                 -o-transition: all .3s linear;
+//                 .mc-breadcrumb-link {
+//                     color: $info-color;
+//                     transition: all .3s linear;
+//                     -webkit-transition: all .3s linear;
+//                     -moz-transition: all .3s linear;
+//                     -ms-transition: all .3s linear;
+//                     -o-transition: all .3s linear;
+//                     text-decoration: none;
+//                      &::after {
+//                         content: '~'; 
+//                         color: $color;
+//                         padding-left: 4px; 
+//                         transition: all .3s linear;
+//                         -webkit-transition: all .3s linear;
+//                         margin: 0 6px;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+
+// }
+
+// @media(max-width:768px){
+//     .mc-card .mc-breadcrumb{
+//         flex-wrap: wrap;
+//         justify-content: center;
+//     }
+//     .mc-card .mc-breadcrumb .mc-breadcrumb-list{
+//         justify-content: center;
+//     }
+// }
+
+@import './variables.scss';
+
+.mc-card {
+  background-color: $bg-white;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  padding: 20px;
+  transition: all 0.3s linear;
+
+  &:hover {
+    box-shadow: 0 15px 25px 0 rgba(0, 0, 0, 0.06);
+  }
+
+  .mc-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+
+    .mc-breadcrumb-title {
+      font-size: 20px;
+      font-weight: 600;
+      text-transform: capitalize;
+      margin-bottom: 0;
+      white-space: nowrap;
+    }
+
+    .mc-breadcrumb-list {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 0;
+
+      .mc-breadcrumb-item {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        text-transform: capitalize;
+
+        .mc-breadcrumb-link {
+          color: $info-color;
+          text-decoration: none;
+          transition: color 0.3s;
+
+          &:hover {
+            color: darken($info-color, 10%);
+          }
+
+          &::after {
+            content: '~';
+            color: $color;
+            margin: 0 6px;
+          }
+
+          // Remove `~` after last breadcrumb
+          &:last-child::after {
+            content: '';
+            margin: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+// 🔽 Mobile Responsive
+@media (max-width: 768px) {
+  .mc-card {
+    padding: 16px;
+
+    .mc-breadcrumb {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+
+      .mc-breadcrumb-title {
+        font-size: 18px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .mc-breadcrumb-list {
+        justify-content: center;
+        gap: 8px;
+      }
+
+      .mc-breadcrumb-item {
+        font-size: 13px;
+      }
+    }
+  }
+}
