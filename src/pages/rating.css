@@ -1,0 +1,153 @@
+.action-btn
+{
+  background-color: #77C3EC;
+  color: white;
+  border: none;
+}
+.add-btn{
+  background-color: #77C3EC;
+  border: none;
+  
+}
+
+.status-active{
+  height: 22px;
+  border-radius: 40px;
+  background-color: rgb(40, 199, 111);
+  
+  width: 75px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 22px;
+  display: block;
+  text-align: center;
+
+}
+
+.status-expired{
+    height: 22px;
+  border-radius: 40px;
+  background-color: #f57d2d;
+  
+  width: 75px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 22px;
+  display: block;
+  text-align: center;
+}
+
+.search {
+  display: flex;
+  justify-content: end;
+  /* margin-top: -28px; */
+}
+
+@media(max-width:540px) {
+  .searching {
+    width: 14rem !important;
+      margin-top: 35px!important;
+
+  }
+}
+
+.star-rating {
+  display: flex;
+}
+
+.star {
+  position: relative;
+  font-size: 1.3rem;
+  display: inline-block;
+}
+
+.filled {
+  /* position: absolute; */
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  color: gold; 
+  white-space: nowrap;
+}
+
+.empty {
+  color: lightgray; 
+}
+
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  transition: transform 0.3s;
+}
+
+.image-wrapper img:hover {
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 2;
+  box-shadow: 0 0 4px rgba(0,0,0,0.3);
+}
+
+.enlarged-image-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.enlarged-image {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.close-button {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 10000;
+}

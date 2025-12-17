@@ -1,0 +1,117 @@
+.status-card {
+  background: #f8f9fa;
+  padding: 15px 25px; // thoda aur padding
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  flex: 1 1 200px; // flex-grow, flex-shrink, flex-basis (width control)
+  min-width: 200px; // minimum width
+  transition: 0.3s;
+  border: 1px solid transparent;
+
+  h6 {
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+
+  p {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+
+  &:hover,
+  &.active {
+    background: #f47b1e;
+    color: white;
+    border-color: #f47b1e;
+  }
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.25rem;
+  text-transform: capitalize;
+  color: #fff;
+}
+
+/* Status colors */
+.status-0 {
+  background-color: #ffc107;
+}
+
+/* Pending - Yellow */
+.status-1 {
+  background-color: #28a745;
+}
+
+/* Approved - Green */
+.status-3 {
+  background-color: #dc3545;
+}
+
+/* Rejected - Red */
+.status-4 {
+  background-color: #fd7e14;
+}
+
+/* Suspended - Orange */
+.status-5 {
+  background-color: #6c757d;
+}
+
+/* Terminated - Gray */
+
+.action-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  
+  &:hover {
+    transform: scale(1.15);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Different background colors */
+.action-icon.view {
+  background: #e8f0fe;
+  color: #1a73e8;
+}
+
+.action-icon.approve {
+  background: #e6f4ea;
+  color: green;
+}
+
+.action-icon.reject {
+  background: #fdecea;
+  color: red;
+}
+
+.action-icon.terminate {
+  background: #fbeaea;
+  color: darkred;
+}
+
+.action-icon.suspend {
+  background: #fff4e5;
+  color: orange;
+}
+
+
+.action-icon.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none; // prevent click even if JS tries
+}
